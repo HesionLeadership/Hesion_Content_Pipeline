@@ -1,0 +1,57 @@
+# The free market isn’t so free. Just look at Jensen Huang
+
+**Source:** Fast Company  
+**Published:** 2026-11-23T17:28:22  
+**URL:** [https://www.fastcompany.com/91647566/the-free-market-isnt-so-free-just-look-at-jensen-huang](https://www.fastcompany.com/91647566/the-free-market-isnt-so-free-just-look-at-jensen-huang)  
+**Content basis:** Headline + teaser only (contents NOT verified)
+
+## Summary
+Full article not retrieved. Teaser says: Nvidia's board reinstated Jensen Huang as CEO just 11 days after his resignation amid an affair scandal with possible ties to Chinese intelligence, allegations of toxic management, and reports that President Trump personally pressured the board to reverse its decision.
+
+## Organizational Psychology Angle
+The piece raises questions about board independence, external political interference in governance, and the tension between shareholder/market pressure and accountability processes when a charismatic or high-value leader faces misconduct allegations.
+
+## Leadership Lesson
+CHROs and COOs should ensure that board governance and investigation processes remain insulated from external pressure (political, market, or otherwise) so that accountability decisions are based on completed findings rather than stock price or outside influence—preserving both procedural integrity and employee trust.
+
+## Strength Score
+**6/10** — The teaser surfaces genuine organizational psychology themes—board independence, procedural justice, leader accountability, and toxic leadership allegations—but since the full article was not retrieved, depth and specifics cannot be verified, capping the score at 6.
+
+## Supporting Research
+No matching research found.
+
+## Original Story Summary
+<p class="wp-block-paragraph">There&#8217;s plenty to scratch your head about in the speedy and surprising return of Jensen Huang as Nvidia CEO, just 11 days after he resigned following revelations of an affair with a woman who <a href="https://www.fastcompany.com/91645183/jensen-huang-scandal-human-nature-cybersecurity">may have helped make him a target</a> of Chinese intelligence. Never mind the fact that <a href="https://www.fastcompany.com/91640747/jensen-huang-may-be-out-at-nvidia-the-rise-and-fall-of-one-of-the-key-figures-in-the-ai-boom">two other allegations</a> of improper relationships with Nvidia employees have emerged, alongside a slew of claims about his <a href="https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html">reportedly toxic</a> management style. Or that he&#8217;s still, technically, under investigation, according to <a href="https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director">Nvidia&#8217;s statement</a> announcing his return. Or that six days earlier, the board <a href="https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf">told investors</a> it &#8220;does not intend to reinstate Jensen as CEO.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">Perhaps most head-scratching of all is the White House&#8217;s claim to reporters that &#8220;President Trump was totally involved&#8221; in Huang&#8217;s return to the company, and reports that he dialed into a board meeting to argue for the return of the executive whose resignation the board had accepted less than two weeks earlier. Trump has since claimed in <a href="https://x.com/atrupar/status/2124886204483055622">a call to CNBC</a> following the announcement that Huang was &#8220;exonerated&#8221;—before adding, almost incongruously, that &#8220;he&#8217;s in the business of selling chips.&#8221; (That leap between one thought—the basis for which remains unclear, given the unfinished independent investigation—and another tells its own story.)</p>
+
+
+
+<p class="wp-block-paragraph">Senator Elizabeth Warren has called the decision &#8220;reckless.&#8221; There&#8217;s another word for it that might come to mind. But the most diplomatic way to say it is that it&#8217;s the end of a free market in the United States.</p>
+
+
+
+<p class="wp-block-paragraph">Leaders of countries can have their own opinions about who should run a major company operating in their country. But they shouldn&#8217;t be influencing boardroom discussions about the running of that company. Nvidia&#8217;s own announcement acknowledges that directors received &#8220;input from senior levels&#8221; of the U.S. government before concluding that Huang&#8217;s reinstatement posed no national security risk.</p>
+
+
+
+<p class="wp-block-paragraph">The massive losses in the stock market, with Nvidia a lynchpin of the <a href="https://www.fastcompany.com/section/artificial-intelligence" title="AI">AI</a> boom, won&#8217;t have gone unnoticed at 1600 Pennsylvania Avenue. And for a man who professes to be the master of &#8220;<a href="https://www.fastcompany.com/3068552/i-call-it-truthful-hyperbole-the-most-popular-quotes-from-trumps-the-art-of-the-deal">the art of the deal</a>,&#8221; a deal that boosted Nvidia&#8217;s market value by roughly $1 trillion in a matter of hours sounds like a pretty sweet deal.</p>
+
+
+
+<p class="wp-block-paragraph">But <a href="https://www.fastcompany.com/91647421/tech-stocks-up-today-nvidia-amazon-spacex-will-rebound-last">rising share prices</a> don&#8217;t answer questions about Huang&#8217;s conduct, or his paramour&#8217;s <a href="https://www.fastcompany.com/91640240/who-alice-huang-what-know-about-businesswoman-involved-nvidia-scandal">potential ties</a> to Chinese intelligence. Nor do they explain why a supposedly independent board tasked with holding executives accountable appears to have allowed a world leader to influence its deliberations and ultimately sway its decision. Trump, after all, <a href="https://www.bbc.com/news/articles/cq5y1k8ez407o">explicitly said</a> he “convinced them” to reinstate Huang.</p>
+
+
+
+<p class="wp-block-paragraph">And what about the Nvidia employees on the receiving end of Huang&#8217;s reported tirades? According to <em>The New York Times</em>, he has <a href="https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html">threatened</a> to rip off employees&#8217; arms and beat them to death with them, tear the tops of their heads off and &#8220;pee on your brain,&#8221; and told one employee that his mother should have aborted him. To be sure, many Nvidia employees have expressed support for Huang. But at least when Sam Altman was deposed as CEO by his board at OpenAI nearly three years ago to the day, the groundswell of opinion in favor of <a href="https://www.fastcompany.com/90987884/sam-altman-is-back-as-openais-ceo">reinstating him</a> represented a near-unanimous employee revolt.</p>
+
+
+
+<p class="wp-block-paragraph">The truth is that Jensen Huang may ultimately be cleared of the most serious allegations being made against him—that&#8217;s literally what investigations are for. But the independent investigation hasn&#8217;t concluded. And some of the most powerful people in America seem to have arrived at the verdict first, and decided the process can catch up later. That&#8217;s not a free market. But it is a big, beautiful trade.</p>
+
+---
+
+**Status:** Pending review  
+**Discovered:** 2026-11-23 19:48:01
