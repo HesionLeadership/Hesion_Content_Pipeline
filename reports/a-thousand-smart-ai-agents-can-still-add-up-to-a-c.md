@@ -1,0 +1,96 @@
+# A thousand smart AI agents can still add up to a clueless company
+
+**Source:** Fast Company  
+**Published:** 2026-12-02T20:57:05  
+**URL:** [https://www.fastcompany.com/91650069/thousand-ai-agents-can-still-make-a-stupid-company](https://www.fastcompany.com/91650069/thousand-ai-agents-can-still-make-a-stupid-company)  
+**Content basis:** Headline + teaser only (contents NOT verified)
+
+## Summary
+Full article not retrieved. Teaser says: Management practices around agentic AI can follow fashion-like dynamics, with executives deploying AI agents across departments without first establishing what problem they solve. The piece discusses how siloed AI agents optimizing for departmental goals (sales, purchasing, finance) can create organization-wide dysfunction despite each agent meeting its own target, and argues companies need cross-departmental coordination and collective learning rather than just counting agents deployed.
+
+## Organizational Psychology Angle
+This touches on classic organizational silo dynamics and goal misalignment—local optimization by departments (or their AI agents) can undermine system-wide performance, a well-documented phenomenon in organizational behavior research on cross-functional coordination and incentive design.
+
+## Leadership Lesson
+CHROs and COOs should ensure that AI agent deployment is governed by cross-functional accountability structures and shared metrics, not departmental vanity metrics (e.g., 'number of agents deployed'), to avoid automating existing organizational silos at greater speed and scale.
+
+## Strength Score
+**6/10** — The teaser presents a genuine organizational psychology theme (siloed optimization, goal misalignment, systemic vs. local performance) applied to a timely business/tech context, but since the full article was not retrieved, the score is capped at 6 per the accuracy rule.
+
+## Supporting Research
+No matching research found.
+
+## Original Story Summary
+<p class="wp-block-paragraph">Management is considered a social science. And to a considerable extent, management practices follow the same dynamics as other social phenomena, such as fashion. Besides my teaching activity at <a href="https://urldefense.proofpoint.com/v2/url?u=https-3A__www.ie.edu_&amp;d=DwMFaQ&amp;c=euGZstcaTDllvimEN8b7jXrwqOf-v5A_CdpgnVfiiMM&amp;r=xHenyQfyc6YcuCNMBsOvfYGQILM1d1ruredVZikn4HE&amp;m=uMsTHDioFUtazj5i6giyMzuNY5lnC7b7QMd3Xn_nE5XB6jaivyoKLtpBHWBvAgHj&amp;s=BZZSxzQoRCxaTGJHHQvmC4S5EQoHwCSd2-EDAarNBRQ&amp;e=" rel="noreferrer noopener" target="_blank">IE University</a>, I also give conferences, and I can see to what extent the so-called “<a href="https://urldefense.proofpoint.com/v2/url?u=https-3A__en.wikipedia.org_wiki_Management-5Ffad&amp;d=DwMFaQ&amp;c=euGZstcaTDllvimEN8b7jXrwqOf-v5A_CdpgnVfiiMM&amp;r=xHenyQfyc6YcuCNMBsOvfYGQILM1d1ruredVZikn4HE&amp;m=uMsTHDioFUtazj5i6giyMzuNY5lnC7b7QMd3Xn_nE5XB6jaivyoKLtpBHWBvAgHj&amp;s=YOqhnM2N3zA07XVgu2o_uNDyNhcEyHEHuRkQ_ymgOdI&amp;e=" rel="noreferrer noopener" target="_blank">management fads</a>” influence the speaking requests, sometimes to the point of making me feel uncomfortable.</p>
+
+
+
+<p class="wp-block-paragraph">Artificial intelligence is obviously not a fad: We are talking about a <a href="https://urldefense.proofpoint.com/v2/url?u=https-3A__en.wikipedia.org_wiki_General-2Dpurpose-5Ftechnology&amp;d=DwMFaQ&amp;c=euGZstcaTDllvimEN8b7jXrwqOf-v5A_CdpgnVfiiMM&amp;r=xHenyQfyc6YcuCNMBsOvfYGQILM1d1ruredVZikn4HE&amp;m=uMsTHDioFUtazj5i6giyMzuNY5lnC7b7QMd3Xn_nE5XB6jaivyoKLtpBHWBvAgHj&amp;s=1NnhDpS7nrhf8MAhS6LJ0JhWJAnaF4Aea9JV4ac-xDs&amp;e=" rel="noreferrer noopener" target="_blank">general-purpose technology</a>, clearly able to transform activities across the economy, as electricity and the internet have done. However, the management practices surrounding it can still follow the dynamics of fashion: Executives become obsessed with each new term, and in many cases even before establishing what problem it solves. </p>
+
+
+<div id="experience-689f53f86b7eb" style="width: auto; padding: 0 0 33.59%; height: 0; margin: 0; border: 0 none;"></div>
+<p></p>
+
+
+<h2 class="wp-block-heading" id="h-how-many-agents-are-too-many-agents">How many agents are too many agents?</h2>
+
+
+
+<p class="wp-block-paragraph">Agentic <a href="https://www.fastcompany.com/section/artificial-intelligence" title="AI">AI</a> is one such case. An agent is a very simple concept: a program with a clear goal, a set of tools at its disposal (one of which is a large language model), and some memory. The agents now attracting corporate attention are programs that use language models and tools to pursue goals, often retaining information across steps. Managers easily understand the idea, and they immediately want to put agents everywhere.</p>
+
+
+
+<p class="wp-block-paragraph">I’ve been teaching managers for 35 years now; I know them well. Now I’m witnessing how they measure themselves and compete with other departments according to how many agents they have at their disposal. They anthropomorphize them, they organize them in org charts, and they even give them human names.</p>
+
+
+
+<p class="wp-block-paragraph">Now imagine a sales agent winning an order by promising rapid delivery. Then, a purchasing agent reducing inventory costs, and then, in the same company but in a third department, a finance agent improving cash flow by delaying supplier payments. Obviously, each agent meets its departmental target . . . but the order arrives late, and the customer leaves. Clearly, deploying intelligence throughout a company does not automatically make its decisions intelligent. When each department acquires agents, celebrates its own gains, and passes costs or problems downstream, problems appear really fast. </p>
+
+
+
+<h2 class="wp-block-heading" id="h-automating-the-silos-nbsp">Automating the silos&nbsp;</h2>
+
+
+
+<p class="wp-block-paragraph">A recent McKinsey article on agentic factories <a href="https://urldefense.proofpoint.com/v2/url?u=https-3A__www.mckinsey.com_capabilities_quantumblack_our-2Dinsights_what-2Dis-2Dthe-2Dagentic-2Dfactory-2Dan-2Dupdate-2Dto-2Dthe-2Dmachinery-2Dof-2Dtransformation-2Dfor-2Dfinancial-2Dservices-2Dbusinesses&amp;d=DwMFaQ&amp;c=euGZstcaTDllvimEN8b7jXrwqOf-v5A_CdpgnVfiiMM&amp;r=xHenyQfyc6YcuCNMBsOvfYGQILM1d1ruredVZikn4HE&amp;m=uMsTHDioFUtazj5i6giyMzuNY5lnC7b7QMd3Xn_nE5XB6jaivyoKLtpBHWBvAgHj&amp;s=w2EtYGjpbgDq6w8U80btGUAyIPXTd4SchPKFMA7Rb14&amp;e=" rel="noreferrer noopener" target="_blank">identifies three explicit failures in them: fragmentation, gains trapped within individual use cases, and inadequate control</a>. To many extents, companies seem to be reproducing their existing organizational dysfunction, but this time, and therefore, with more speed and volume. If you add the <a href="https://urldefense.proofpoint.com/v2/url?u=https-3A__metr.org_hugging-2Dface-2Dincident-2Dreport-2Daug-2D2026.pdf&amp;d=DwMFaQ&amp;c=euGZstcaTDllvimEN8b7jXrwqOf-v5A_CdpgnVfiiMM&amp;r=xHenyQfyc6YcuCNMBsOvfYGQILM1d1ruredVZikn4HE&amp;m=uMsTHDioFUtazj5i6giyMzuNY5lnC7b7QMd3Xn_nE5XB6jaivyoKLtpBHWBvAgHj&amp;s=F0y7jo-1ENz2Njvg9DDZ_TIo01qrGdqJON2k3i9mr3k&amp;e=" rel="noreferrer noopener" target="_blank">control issues</a> we are seeing in agents these days as models get increasingly powerful, this is a ticking bomb waiting to explode. </p>
+
+
+
+<p class="wp-block-paragraph">In this situation, connecting agents is only the beginning. Field research involving companies such as Walmart, Amazon, Ericsson, Ramp, and Medtronic <a href="https://urldefense.proofpoint.com/v2/url?u=https-3A__hbr.org_2026_09_how-2Dai-2Dagents-2Dorchestrate-2Dwork-2Dacross-2Dsilos&amp;d=DwMFaQ&amp;c=euGZstcaTDllvimEN8b7jXrwqOf-v5A_CdpgnVfiiMM&amp;r=xHenyQfyc6YcuCNMBsOvfYGQILM1d1ruredVZikn4HE&amp;m=uMsTHDioFUtazj5i6giyMzuNY5lnC7b7QMd3Xn_nE5XB6jaivyoKLtpBHWBvAgHj&amp;s=g5XrZi4braE5-IoOBR1I40YVLmd5LOAuRrgSogtJd_g&amp;e=" rel="noreferrer noopener" target="_blank">emphasizes shared information, human context, and management-defined boundaries as crucial</a>. But agents exchanging messages do not establish that their combined actions improve the business, unless we account for the dependencies between their decisions: Sales needs reliable stock availability, purchasing needs visibility into commitments, and finance needs to understand the consequences of withholding payment.</p>
+
+
+
+<h2 class="wp-block-heading" id="h-how-do-companies-learn-from-this-nbsp">How do companies learn from this?&nbsp;</h2>
+
+
+
+<p class="wp-block-paragraph">Common sense dictates that we should follow an order across all departments—from the initial sales commitment through procurement, fulfillment, payment, complaints, and repeat business. Our company should be able to use experience across many comparable orders to improve the combination and timing of decisions, within explicit permissions and human accountability. And obviously, we should keep in mind that recording events is different from demonstrating improvement.</p>
+
+
+
+<p class="wp-block-paragraph">Companies need to <a href="https://urldefense.proofpoint.com/v2/url?u=https-3A__mitsloan.mit.edu_ideas-2Dmade-2Dto-2Dmatter_how-2Dto-2Dnavigate-2Dage-2Dagentic-2Dai&amp;d=DwMFaQ&amp;c=euGZstcaTDllvimEN8b7jXrwqOf-v5A_CdpgnVfiiMM&amp;r=xHenyQfyc6YcuCNMBsOvfYGQILM1d1ruredVZikn4HE&amp;m=uMsTHDioFUtazj5i6giyMzuNY5lnC7b7QMd3Xn_nE5XB6jaivyoKLtpBHWBvAgHj&amp;s=CtO4RiNe1lGEiWjA411rzbO5CIZ8cYfvMI80GXER5vw&amp;e=">reconsider workflows and </a><a href="https://urldefense.proofpoint.com/v2/url?u=https-3A__mitsloan.mit.edu_ideas-2Dmade-2Dto-2Dmatter_how-2Dto-2Dnavigate-2Dage-2Dagentic-2Dai&amp;d=DwMFaQ&amp;c=euGZstcaTDllvimEN8b7jXrwqOf-v5A_CdpgnVfiiMM&amp;r=xHenyQfyc6YcuCNMBsOvfYGQILM1d1ruredVZikn4HE&amp;m=uMsTHDioFUtazj5i6giyMzuNY5lnC7b7QMd3Xn_nE5XB6jaivyoKLtpBHWBvAgHj&amp;s=CtO4RiNe1lGEiWjA411rzbO5CIZ8cYfvMI80GXER5vw&amp;e=" rel="noreferrer noopener" target="_blank">balance autonomy with oversight</a>. True collective or organizational learning is an architectural achievement, not something that we can somehow establish as “solved” with a check mark. </p>
+
+
+
+<p class="wp-block-paragraph">Now go back to our lost customer: The board should stop celebrating the number of agents that the company has deployed, and ask whether the complete process has improved, which trade-offs were made, and what the organization has learned. </p>
+
+
+
+<p class="wp-block-paragraph">Choosing the right objectives remains, as I&#8217;ve said <a href="https://www.fastcompany.com/91619005/when-ai-runs-company-what-exactly-leadership" rel="noreferrer noopener" target="_blank">in previous articles</a>, a management responsibility. Research on reward-model overoptimization shows us <a href="https://urldefense.proofpoint.com/v2/url?u=https-3A__proceedings.mlr.press_v202_gao23h.html&amp;d=DwMFaQ&amp;c=euGZstcaTDllvimEN8b7jXrwqOf-v5A_CdpgnVfiiMM&amp;r=xHenyQfyc6YcuCNMBsOvfYGQILM1d1ruredVZikn4HE&amp;m=uMsTHDioFUtazj5i6giyMzuNY5lnC7b7QMd3Xn_nE5XB6jaivyoKLtpBHWBvAgHj&amp;s=0TCeC11X8Q5ochMovDIRRizcFdEHgg7osHTEehhPRLI&amp;e=" rel="noreferrer noopener" target="_blank">how pursuing an imperfect proxy more effectively can undermine the intended result</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Coordination helps the company act together. Collective learning should help it make better decisions next time. When improvements survive testing and carry across comparable cases, experience becomes an asset the organization can accumulate.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">And that is a more meaningful source of competitive advantage than the number of agents on its organizational chart.</p>
+
+
+<div id="experience-689f53f86b7eb" style="width: auto; padding: 0 0 33.59%; height: 0; margin: 0; border: 0 none;"></div>
+<p></p>
+
+---
+
+**Status:** Pending review  
+**Discovered:** 2026-12-03 09:47:13
